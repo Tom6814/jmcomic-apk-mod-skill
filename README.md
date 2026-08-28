@@ -1,7 +1,7 @@
 # JMComic3 APK 逆向修改 Skill
 
 [![Skill](https://img.shields.io/badge/AI-Skill-blue)](https://github.com/Tom6814/jmcomic-apk-mod-skill)
-[![JMComic3](https://img.shields.io/badge/JMComic3-v2.0.29-orange)](https://github.com/Tom6814/JMComic3-APK-NO-Ads)
+[![JMComic3](https://img.shields.io/badge/JMComic3-v2.0.30-orange)](https://github.com/Tom6814/JMComic3-APK-NO-Ads)
 
 一个**面向 AI 编程工具的 Skill 包**，用于自动化完成 JMComic3 Android APK 的逆向修改任务：去除广告、移除游戏/电影板块。
 
