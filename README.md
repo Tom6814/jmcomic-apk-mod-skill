@@ -27,7 +27,7 @@
 | **分支 A：仅去广告** | 清除所有应用内广告，保留游戏/电影板块 |
 | **分支 B：去广告 + 去板块** | 在 A 基础上彻底剔除游戏/电影功能 |
 
-> 2.26.x 适配见独立 skill：jmcomic-apk-mod-2.26/SKILL.md（避免与 v2.0.29 语义混用）。
+> 2.26.x 的版本差异见 [jmcomic-apk-mod/references/2.26.x.md](jmcomic-apk-mod/references/2.26.x.md)，不写进 SKILL.md 主体。
 
 ---
 
@@ -117,10 +117,10 @@ Skill 和 APK 源码是不同的产物，面向不同的受众：
 ```
 jmcomic-apk-mod-skill/
 ├── README.md
-├── jmcomic-apk-mod/
-│   └── SKILL.md          # v2.0.29 核心 Skill 文件
-└── jmcomic-apk-mod-2.26/
-    └── SKILL.md          # 2.26.x 差异 Skill
+└── jmcomic-apk-mod/
+    ├── SKILL.md          # 核心 Skill 文件（v2.0.29 语义）
+    ├── references/
+    │   └── 2.26.x.md     # 2.26.x 版本差异
 ```
 
 ---
