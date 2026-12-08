@@ -7,6 +7,8 @@ description: "JMComic3 APK 逆向修改：输入 APK 文件，自动解包→去
 
 基于 JMComic3 v2.0.29（React + Webpack 架构）的 APK 逆向修改实战经验。
 
+> 遇到其他版本时，先读 references/ 下对应的差异文档；2.26.x 见 [references/2.26.x.md](references/2.26.x.md)。
+
 **使用流程**：
 1. 用户提供 APK → 解包
 2. **向用户提问，确认需求** → 意图解析 → 输出步骤清单
