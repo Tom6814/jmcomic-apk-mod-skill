@@ -545,6 +545,18 @@ done
 
 注意：这是在 hooks 之前返回。2.26.10 每个广告位是独立实例，实测正常；如果同一实例会在不同 adKey 间切换，把早退移到所有 hooks 之后，只改渲染分支。
 
+### 1.1 详情页自定义 adv_img 列表
+
+详情页 1965.*.chunk.js 还有一套不经过共享组件的广告列表（adv_img / adv_text / adv_link）。渲染条件通常是：
+
+    !Ae&&Me.length>0&&Me.map(...)
+
+把条件改成：
+
+    !1&&Me.length>0&&Me.map(...)
+
+即可隐藏，不要清空 Me 数据；2.26.10 里只有 1965 使用 adv_img。
+
 ### 2. first_links 文字链接
 
     grep -rl "first_links" assets/public/static/js/*.js
