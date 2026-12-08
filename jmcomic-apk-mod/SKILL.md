@@ -612,6 +612,10 @@ a 是该文件里的 React 变量名，按实际替换。这样进入该步骤�
 
     E.map -> [].map
 
+### 5.1 18+ 页 banner 轮播
+
+5169 里还有两个 w-11/12 h-[80px] 的 j.RC 轮播（I/T 数组）。把每个 (0,S.jsx)("div",{className:"w-11/12 h-[80px] 前面加 !1&&，或把 children 置空，即可隐藏。
+
 ### 6. 首页顶部小遊戲/小電影 tab
 
 2.26.10 首页顶部 banner tab 在 5169 的 m 数组：
@@ -641,6 +645,10 @@ a 是该文件里的 React 变量名，按实际替换。这样进入该步骤�
 这样不匹配时直接继续启动。也可以把硬编码哈希换成你的签名证书 SHA-256，但 debug keystore 每次重建都会变，goto 更稳。
 
 注意：android:debuggable="true" 的包会跳过该检查；release 包不会。
+
+### 8.1 notifAds / app_user_notice 全屏弹窗
+
+9297.*.chunk.js 里 L.notifAds 会渲染 app_user_notice 广告弹窗（JM Plus/赞助类）。把 L.notifAds&&(0,I.jsxs)(x.A 改成 !1&&(0,I.jsxs)(x.A 即可关闭。
 
 ### 9. GitHub Actions 打包
 
